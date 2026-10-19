@@ -1,0 +1,3 @@
+method,test_accuracy
+Gaussian HMM,1.0
+DTW,0.9

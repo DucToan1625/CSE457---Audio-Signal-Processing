@@ -1,0 +1,7 @@
+# PLACEHOLDER ONLY - replace with phone inventory from instructor
+WORD PHONE_1 PHONE_2
+mo PH_A PH_B
+dong PH_C PH_D
+len PH_E PH_F
+xuong PH_G PH_H
+dung PH_I PH_J

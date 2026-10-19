@@ -1,0 +1,5 @@
+threshold_gap_per_frame,n_total,n_accepted,coverage,accepted_accuracy,n_rejected
+0.0,10,10,1.0,1.0,0
+9.393501434863197,10,7,0.7,1.0,3
+17.181613830888033,10,5,0.5,1.0,5
+24.42141896003742,10,3,0.3,1.0,7

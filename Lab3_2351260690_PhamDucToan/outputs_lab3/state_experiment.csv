@@ -1,0 +1,4 @@
+n_states,test_accuracy,train_seconds_total,all_models_converged,mean_iterations
+3,1.0,0.2923552000429481,True,6.8
+5,1.0,0.40790409996407107,True,11.4
+7,0.8,0.4170902000623755,True,9.6

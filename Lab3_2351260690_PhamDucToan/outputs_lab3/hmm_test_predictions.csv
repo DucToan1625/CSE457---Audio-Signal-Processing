@@ -1,0 +1,11 @@
+file,true_label,true_word,pred_label,pred_word,correct,top_score,top2_gap
+dataset\test\mo\mo_01.wav,mo,mở,mo,mở,True,-2349.2074470912835,628.3798875207608
+dataset\test\mo\mo_02.wav,mo,mở,mo,mở,True,-2734.645221640831,470.78781644215314
+dataset\test\dong\dong_01.wav,dong,đóng,dong,đóng,True,-3579.0934113183353,477.06306799866707
+dataset\test\dong\dong_02.wav,dong,đóng,dong,đóng,True,-2825.139101525113,1409.981256488666
+dataset\test\len\len_01.wav,len,lên,len,lên,True,-4091.660454438493,2296.7425379484007
+dataset\test\len\len_02.wav,len,lên,len,lên,True,-4533.544292300085,2485.7032053524763
+dataset\test\xuong\xuong_01.wav,xuong,xuống,xuong,xuống,True,-2354.0532139470174,2195.8620997245275
+dataset\test\xuong\xuong_02.wav,xuong,xuống,xuong,xuống,True,-2073.460433729598,1373.2934307215278
+dataset\test\dung\dung_01.wav,dung,dừng,dung,dừng,True,-3082.3141499102767,1088.923089110137
+dataset\test\dung\dung_02.wav,dung,dừng,dung,dừng,True,-2991.4805227333472,1218.3642849265425
