@@ -1,0 +1,11 @@
+01. Hôm nay thời tiết ở Hà Nội khá dễ chịu và có nắng nhẹ.
+02. Tôi đang học xử lý tín hiệu tiếng nói tại trường đại học.
+03. Buổi sáng tôi thường nghe tin tức và uống một tách cà phê.
+04. Công nghệ trí tuệ nhân tạo đang phát triển rất nhanh.
+05. Việc bảo vệ môi trường là trách nhiệm của tất cả mọi người.
+06. Thư viện của trường có nhiều tài liệu phục vụ việc học tập.
+07. Ngày mai chúng tôi sẽ thực hành nhận dạng giọng nói trên máy tính.
+08. Âm thanh cần được thu rõ ràng và hạn chế tiếng ồn xung quanh.
+
+source_A: Hôm nay tôi sẽ thực hành bài toán tách hai nguồn tiếng nói độc lập.
+source_B: Chúng ta cần đánh giá chất lượng âm thanh sau khi xử lý tín hiệu.

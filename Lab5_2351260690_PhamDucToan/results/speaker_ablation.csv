@@ -1,0 +1,5 @@
+Feature,Accuracy
+"MFCC-only, CMN off",1.0
+"MFCC+Delta, CMN off",1.0
+"MFCC-only, CMN on",1.0
+"MFCC+Delta, CMN on",1.0

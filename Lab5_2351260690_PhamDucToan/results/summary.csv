@@ -1,0 +1,2 @@
+SNR input target 5 dB – measured,SNR out noisy,SNR out spectral subtraction,SNR out Wiener,Speaker-ID accuracy,Verification threshold (DEV),Verification FAR (TEST),Verification FRR (TEST),ICA mean |corr| after matching
+5.000000000927352,5.000000000927352,9.759085594089216,9.978442963059566,1.0,0.9950000000000001,0.0,0.0,0.9999881994373839
